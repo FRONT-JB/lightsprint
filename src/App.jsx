@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { nextCount, resetCount } from './counter.js'
+import NotesPanel from './NotesPanel.jsx'
 
 export default function App() {
   const [count, setCount] = useState(0)
@@ -12,6 +13,7 @@ export default function App() {
       <button data-testid="reset-button" onClick={() => setCount(resetCount())}>
         Reset
       </button>
+      <NotesPanel />
     </main>
   )
 }
