@@ -12,6 +12,12 @@ export default function App() {
       </button>{' '}
       <button data-testid="reset-button" onClick={() => setCount(resetCount())}>
         Reset
+      </button>{' '}
+      <button data-testid="decrement-button" onClick={() => setCount((c) => nextCount(c, -1))}>
+        −1
+      </button>{' '}
+      <button data-testid="add-ten-button" onClick={() => setCount((c) => nextCount(c, 10))}>
+        +10
       </button>
       <NotesPanel />
     </main>

@@ -8,6 +8,12 @@ describe('nextCount', () => {
   it('adds the given step', () => {
     expect(nextCount(2, 3)).toBe(5)
   })
+  it('subtracts one with a step of -1', () => {
+    expect(nextCount(5, -1)).toBe(4)
+  })
+  it('adds ten with a step of 10', () => {
+    expect(nextCount(5, 10)).toBe(15)
+  })
 })
 
 describe('resetCount', () => {
